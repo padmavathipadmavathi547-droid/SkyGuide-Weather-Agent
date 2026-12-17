@@ -1,0 +1,11 @@
+
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+weather_agent.log
+email_preview.html
+sent_records/
